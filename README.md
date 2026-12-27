@@ -77,7 +77,7 @@ task records its full path.
 
 ## Updates
 
-The app checks GitHub once a day and offers the new version when there is one.
+The app checks GitHub when it starts and offers the new version when there is one.
 **Help ▸ Check for Updates** does it on demand, and the automatic check can be
 turned off in that same window. Downloads are verified against their published
 checksum before anything is replaced.
